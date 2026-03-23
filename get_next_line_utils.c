@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   get_next_line_utils.c                              :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: uzumaki <uzumaki@student.42.fr>            +#+  +:+       +#+        */
+/*   By: mgogjyan <mgogjyan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/14 22:10:02 by uzumaki           #+#    #+#             */
-/*   Updated: 2026/03/15 20:15:31 by uzumaki          ###   ########.fr       */
+/*   Updated: 2026/03/15 20:20:17 by mgogjyan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,7 +46,7 @@ char	*ft_strjoin(char const *s1, char const *s2)
 
 char	*ft_strchr(const char *s, int c)
 {
-	while (*s == (char)c)
+	while (*s)
 	{
 		if (*s == (char)c)
 			return ((char *)s);

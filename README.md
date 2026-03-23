@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by MelineGogjyan.*
+*This project has been created as part of the 42 curriculum by Meline Gogjyan.*
 
 # get_next_line
 
